@@ -32,14 +32,14 @@ The model uses customer information such as:
 
 ## Application Preview
 
-![App Screenshot](screenshots/app_preview.png)
+![App Screenshot](screenshots/app_preview.jpg)
 
 ## How to Run
 
 Clone the repository:
 
 ```bash
-git clone YOUR_REPO_LINK
+git clone https://github.com/amelialiszka/customer-churn-prediction.git
 cd customer-churn-prediction
 ```
 
